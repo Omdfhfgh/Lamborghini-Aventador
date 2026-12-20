@@ -1,0 +1,11 @@
+WebSimulator/node_modules/
+WebSimulator/dist/
+WebSimulator/.vite/
+WebSimulator/coverage/
+WebSimulator/.vercel/
+WebSimulator/.env.local
+**/node_modules/
+.env
+.env.*
+!.env.example
+*.blend1
